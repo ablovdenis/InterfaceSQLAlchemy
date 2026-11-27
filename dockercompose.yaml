@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:18
+    container_name: db_test
+    env_file:
+      - .env
+    ports:
+      - "${PORT_DB}:5432"
+    volumes:
+      - db_test_volume:/var/lib/postgresql
+
+volumes:
+  db_test_volume:
