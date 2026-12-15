@@ -21,19 +21,9 @@ if config.config_file_name is not None:
 # from myapp import mymodel
 # target_metadata = mymodel.Base.metadata
 from settings import settings as sett
-from DataBase.base_model import Base
+from Infrastructure.DataBase.base_model import Base
 
-from DataBase.Models.ammunition import *
-from DataBase.Models.armor import *
-from DataBase.Models.battle import *
-from DataBase.Models.boss import *
-from DataBase.Models.cell import *
-from DataBase.Models.class_ import *
-from DataBase.Models.effect import *
-from DataBase.Models.item import *
-from DataBase.Models.player import *
-from DataBase.Models.tool import *
-from DataBase.Models.weaponable import *
+from Infrastructure.DataBase import Models # pyright: ignore[reportUnusedImport]
 
 target_metadata = Base.metadata
 
